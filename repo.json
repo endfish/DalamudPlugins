@@ -1,28 +1,11 @@
 [
   {
-    "Author": "Endfish",
-    "Name": "PosePad",
-    "InternalName": "PosePad",
-    "AssemblyVersion": "1.1.1.0",
-    "Description": "用按钮面板快速使用站姿、坐姿、躺姿等常用姿势，以及情感动作与表情；并可选配合 Penumbra 读取当前启用的动作 Mod，在“Mod 动作”页签中直接一键使用。",
-    "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/endfish/PosePad",
-    "DalamudApiLevel": 15,
-    "Punchline": "快速使用常用姿势、表情动作与 Penumbra Mod 动作。",
-    "IconUrl": "https://raw.githubusercontent.com/endfish/PosePad/main/icon.png",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/PosePad/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/PosePad/latest.zip",
-    "LastUpdate": "1777723305"
-  },
-  {
     "Author": "veyn, croizat, Endfish (CN localization)",
     "Name": "Visland-CN",
     "InternalName": "visland_cn",
-    "AssemblyVersion": "1.0.4.0",
+    "AssemblyVersion": "1.0.5.0",
     "Description": "自动处理采集、工坊排班等无人岛事务。",
-    "Changelog": "同步上游至 0.0.0.151，改进采集路线执行与界面，更新 AutoRetainer IPC 联动并移除旧 API 子模块依赖；保留简体中文界面与国服工坊排班导入。",
+    "Changelog": "同步上游至 0.0.0.153。支持读取猫耳小员的下周委托，使用历史排班或剪贴板内容生成预览，应用前检查已有排班。保留国服工坊排班导入。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/endfish/ffxiv_visland_cn",
     "DalamudApiLevel": 15,
@@ -32,15 +15,15 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/Visland-CN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/Visland-CN/latest.zip",
-    "LastUpdate": "1790971334"
+    "LastUpdate": "1797816381"
   },
   {
     "Author": "kawaii, 汉化: Endfish",
     "Name": "HyperboreaCN",
     "InternalName": "HyperboreaCN",
-    "AssemblyVersion": "1.0.1.1",
-    "Description": "以相对安全的方式加载并探索任意区域，主要用于在原本难以抵达的地点拍摄 GPose。\n\n/hyper -> 打开主界面\n/hyper settings -> 打开设置\n/hyper debug -> 打开调试\n/hyper editor -> 打开编辑器\n/hyper log -> 打开日志",
-    "Changelog": "同步上游 1.0.1.1，更新区域数据、地图效果解析和 opcode；保留中文与国服配置兼容、探索会话恢复和副本导览；修复高级移动设置关闭时坐骑控制被错误禁用的问题。",
+    "AssemblyVersion": "1.0.1.5",
+    "Description": "加载并探索不同区域，方便在难以抵达的地点拍摄 GPose。部分任务场景可能导致游戏崩溃，请留意区域列表中的风险提示。\n\n/hyper -> 打开主界面\n/hyper settings -> 打开设置\n/hyper debug -> 打开调试\n/hyper editor -> 打开编辑器\n/hyper log -> 打开日志",
+    "Changelog": "修复飞行状态 Hook 的返回类型及保活包长度校验，改进探索异常时的还原。区域列表会标注用途和领地 ID，已知风险条目需二次确认。任务版游末邦（863）仍可能导致游戏崩溃，请勿加载。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/endfish/Hyperborea-CN",
     "Tags": [
@@ -57,15 +40,15 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/HyperboreaCN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/HyperboreaCN/latest.zip",
-    "LastUpdate": "1790971289"
+    "LastUpdate": "1797816369"
   },
   {
     "Author": "Minmoose, Asgard 与贡献者；汉化：Endfish",
     "Name": "Brio-CN",
     "InternalName": "Brio-CN",
-    "AssemblyVersion": "1.0.11.0",
+    "AssemblyVersion": "1.0.12.0",
     "Description": "Brio 的简体中文本地化版本，为 GPose 提供角色生成、骨骼姿势编辑、动作播放、灯光、镜头、时间、天气与场景控制等高级功能。\n\n本分支还包含表情编辑器、带预览的姿势管理器、常用姿势快捷入口、Penumbra 动作 Mod 识别，以及可导航的世界模型实时预览。",
-    "Changelog": "在角色面板加入表情编辑器和姿势管理器，可从当前帧调整表情，支持伸舌、扩大调节范围，以及按需生成姿势预览。修复骨骼旋转环拖拽跳变，改进跨种族动作加载与失败处理。默认姿势按类别固定排序，动作选择器可识别当前角色生效的 Penumbra 模组及对应动作编号。",
+    "Changelog": "可在当前表情上微调面部细节。新增 NPC 动作筛选、同体型动作匹配和模型提示。道具搜索支持中英文并保留同名的不同模型，世界物体名称和相关界面补齐简体中文。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/endfish/Brio-CN",
     "Tags": [
@@ -82,15 +65,15 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/Brio-CN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/Brio-CN/latest.zip",
-    "LastUpdate": "1794944514"
+    "LastUpdate": "1797816438"
   },
   {
     "Author": "NightmareXIV, kawaii；简中维护：Endfish",
     "Name": "AutoRetainer-CN",
     "InternalName": "AutoRetainer",
-    "AssemblyVersion": "4.6.2.1",
+    "AssemblyVersion": "4.6.2.30",
     "Description": "AutoRetainer 简体中文维护分支。自动收取并重新派遣雇员探险，也可管理部队潜水艇等探索任务。",
-    "Changelog": "同步上游 4.6.1.26，新增单轮多角色模式、异常提示及潜水艇派遣保护；补齐中文界面并防止空游戏文本误匹配；保留 RetainerPricing IPC v1 与调价互斥，保护调价任务不被上游恢复流程抢占。",
+    "Changelog": "同步上游 4.6.2.30，改进雇员菜单、确认对话框与潜水艇探索文本识别。保留简体中文界面、RetainerPricing IPC v1 和调价互斥保护。请勿与 AutoRetainer 原版同时启用。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/endfish/AutoRetainer-CN",
     "DalamudApiLevel": 15,
@@ -100,7 +83,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/AutoRetainer-CN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/AutoRetainer-CN/latest.zip",
-    "LastUpdate": "1790971304"
+    "LastUpdate": "1797816388"
   },
   {
     "Author": "Endfish",
@@ -149,7 +132,7 @@
     "Author": "Endfish",
     "Name": "已收藏提示",
     "InternalName": "CollectionGuard",
-    "AssemblyVersion": "0.2.2.0",
+    "AssemblyVersion": "0.2.3.0",
     "Description": "打开收藏柜或幻化柜的存入列表后，插件会在装备行右缘显示非交互状态色条：金色表示同物品已存入幻化柜，橙红表示该部位已存在于已存套装中，浅蓝表示收藏柜已有。悬停时在游戏窗口外侧显示完整说明。插件只读取本地状态，不发送网络请求。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/endfish/CollectionGuard",
@@ -166,20 +149,21 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/CollectionGuard/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/CollectionGuard/latest.zip",
-    "LastUpdate": "1789783405"
+    "LastUpdate": "1797816364",
+    "Changelog": "只在收藏柜或幻化柜存入列表可见时刷新收藏状态。需要先载入收藏柜数据时，幻化柜标题栏会提示打开收藏柜，载入后提示自动消失。"
   },
   {
     "Author": "Endfish",
     "Name": "魔光键影 Tab 补全",
     "InternalName": "KeyboundTab",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.0.1.0",
     "Punchline": "手动按快捷键填入当前词条，由自己回车发送。",
-    "Description": "魔光键影的手动词条补全工具，支持自定义快捷键、前缀匹配和连续换选。按键只填入当前可见的完整中文词条，由玩家自己按 Enter 发送；读条词条加权但保留其他候选。适配国服游戏版本 2026.10.06.0000.0000，未适配版本自动关闭补全。使用 /kbt 打开设置，/kbt status 查看状态。",
+    "Description": "魔光键影的手动词条补全工具，支持自定义快捷键、前缀匹配和连续换选。按键只填入当前可见的完整中文词条，由玩家自己按 Enter 发送；读条词条加权但保留其他候选。使用 /kbt 打开设置，/kbt status 查看状态。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/endfish/KeyboundTab",
     "IconUrl": "https://raw.githubusercontent.com/endfish/KeyboundTab/main/icon.png",
     "DalamudApiLevel": 15,
-    "Changelog": "首个正式版：手动快捷键补全当前可见中文词条，支持前缀匹配、连续换选、读条加权与自定义组合键；保留普通及绿墙词条候选，不自动发送。",
+    "Changelog": "移除固定客户端日期限制，改用 Dalamud 解析的输入接口。成功启动时不再发送聊天提示，登录前跳过更新，减少后台扫描和同步写盘。快捷键只填入词条，仍需手动按 Enter 发送。",
     "Tags": [
       "gold saucer",
       "typing",
@@ -189,6 +173,6 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/KeyboundTab/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/KeyboundTab/latest.zip",
-    "LastUpdate": "1793164015"
+    "LastUpdate": "1797816395"
   }
 ]
