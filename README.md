@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/endfish/DalamudPlugins/main/repo.json
 | --- | --- | --- | --- | --- |
 | Visland-CN | 1.0.5.0 | 无人岛采集与工坊排班工具。支持国服排班导入、下周委托规划和应用前的排班冲突检查。 | https://github.com/endfish/ffxiv_visland_cn/tree/master | 已发布 |
 | HyperboreaCN | 1.0.1.5 | 为 GPose 加载和探索不同区域，提供副本导览、会话恢复和风险提示。任务版游末邦（863）仍可能导致游戏崩溃，请勿加载。 | https://github.com/endfish/Hyperborea-CN/tree/enhancements | 已发布 |
-| Brio-CN | 1.0.12.0 | GPose 角色、姿势、表情、灯光与镜头工具。支持 NPC 动作筛选、中英文道具检索、姿势预览和 Penumbra 动作 Mod 识别。 | https://github.com/endfish/Brio-CN/tree/zh-CN | 已发布 |
+| Brio-CN | 1.0.13.0 | GPose 角色、姿势、表情、灯光与镜头工具。支持分区组合表情、按地图查找常驻 NPC、自动搭配手持道具、带姿势复制角色和 Glamourer 外观同步。 | https://github.com/endfish/Brio-CN/tree/zh-CN | 已发布 |
 | AutoRetainer-CN | 4.6.2.30 | 自动收取并重新派遣雇员探险，管理部队潜水艇探索。支持调价 IPC v1 和互斥保护，不能与原版同时启用。 | https://github.com/endfish/AutoRetainer-CN/tree/master | 已发布 |
 | RetainerRepricerCN | 1.0.0.0 | 根据游戏内实时行情批量调整所选雇员挂单，支持压价、限速、暂停和停止；需要 AutoRetainer-CN 4.6.2.0 或兼容的调价桥接。 | https://github.com/endfish/RetainerRepricerCN | 已发布 |
 | GatherBuddy-CN | 3.8.11.3 | 查询采集物、鱼类、鱼饵和地点，追踪采集时间、天气与闹钟的简体中文与国服适配版；与上游原版不能同时启用。 | https://github.com/endfish/GatherBuddy-CN | 已发布 |

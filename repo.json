@@ -46,9 +46,9 @@
     "Author": "Minmoose, Asgard 与贡献者；汉化：Endfish",
     "Name": "Brio-CN",
     "InternalName": "Brio-CN",
-    "AssemblyVersion": "1.0.12.0",
+    "AssemblyVersion": "1.0.13.0",
     "Description": "Brio 的简体中文本地化版本，为 GPose 提供角色生成、骨骼姿势编辑、动作播放、灯光、镜头、时间、天气与场景控制等高级功能。\n\n本分支还包含表情编辑器、带预览的姿势管理器、常用姿势快捷入口、Penumbra 动作 Mod 识别，以及可导航的世界模型实时预览。",
-    "Changelog": "可在当前表情上微调面部细节。新增 NPC 动作筛选、同体型动作匹配和模型提示。道具搜索支持中英文并保留同名的不同模型，世界物体名称和相关界面补齐简体中文。",
+    "Changelog": "新增表情库，可逐帧选取表情，分别搭配眉眼和嘴部。支持按地图查找常驻 NPC，也可为 NPC 动作保存手持道具搭配，播放时自动装备。从场景复制角色会保留当前姿势，按住 Shift 可关联原角色。GPose 中可与 Glamourer 同步普通人形角色的装备、双染色和捏脸，主副手仍由 Brio 控制。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/endfish/Brio-CN",
     "Tags": [
@@ -65,7 +65,7 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/Brio-CN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/Brio-CN/latest.zip",
-    "LastUpdate": "1797816438"
+    "LastUpdate": "1798441175"
   },
   {
     "Author": "NightmareXIV, kawaii；简中维护：Endfish",
