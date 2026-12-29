@@ -17,6 +17,8 @@ https://raw.githubusercontent.com/endfish/DalamudPlugins/main/repo.json
 3. 将上面的仓库地址添加到额外仓库列表
 4. 打开插件安装器后，即可查看并安装这里维护的插件
 
+**切换 Penumbra-CN 和 Glamourer-CN 前**，请先备份配置与设计，停用原版、其他汉化版和开发版。两个插件各自沿用原版的内部名称和配置，同一插件只启用一个版本。先启用 Penumbra-CN 或兼容的 Penumbra，再启用 Glamourer-CN。
+
 ## 插件列表
 
 | 插件 | 正式版本 | 简介 | 发布源码 | 状态 |
@@ -29,3 +31,5 @@ https://raw.githubusercontent.com/endfish/DalamudPlugins/main/repo.json
 | GatherBuddy-CN | 3.8.11.3 | 查询采集物、鱼类、鱼饵和地点，追踪采集时间、天气与闹钟的简体中文与国服适配版；与上游原版不能同时启用。 | https://github.com/endfish/GatherBuddy-CN | 已发布 |
 | CollectionGuard（已收藏提示） | 0.2.3.0 | 在收藏柜和幻化柜存入列表中标记已收藏的装备。按需读取本地状态，缺少收藏柜数据时提示先打开收藏柜。 | https://github.com/endfish/CollectionGuard | 已发布 |
 | KeyboundTab（魔光键影 Tab 补全） | 1.0.1.0 | 手动按快捷键填入可见中文词条，支持前缀匹配、连续换选和读条加权。取消固定客户端日期限制，仍需玩家按 Enter 发送。 | https://github.com/endfish/KeyboundTab | 已发布 |
+| Penumbra-CN | 1.7.2.1 | 管理模组、合集和角色分配，支持国服角色名、服务器识别和 Brio-CN 装备联动。 | https://github.com/endfish/Penumbra-CN | 已发布 |
+| Glamourer-CN | 1.7.1.3 | 调整捏脸、装备与染色，保存外观设计并自动应用。需先启用兼容的 Penumbra。 | https://github.com/endfish/Glamourer-CN | 已发布 |

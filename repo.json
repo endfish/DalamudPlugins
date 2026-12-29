@@ -174,5 +174,62 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/KeyboundTab/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/KeyboundTab/latest.zip",
     "LastUpdate": "1797816395"
+  },
+  {
+    "Author": "Ottermandias, Nylfae, Adam, Wintermute",
+    "Name": "Penumbra",
+    "Changelog": "本分支首次正式发布。支持国服角色与服务器识别，沿用原有模组目录、合集、角色分配和 IPC。可配合 Brio-CN 与 Glamourer-CN 从受影响装备列表换装。",
+    "Punchline": "实时加载与管理模组，支持按角色分配合集。",
+    "Description": "Penumbra 简体中文版，由 Endfish 维护。沿用上游插件身份。请先停用其他 Penumbra 版本，再加载本插件。",
+    "InternalName": "Penumbra",
+    "AssemblyVersion": "1.7.2.1",
+    "RepoUrl": "https://github.com/endfish/Penumbra-CN",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "modding"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 69420,
+    "LoadRequiredState": 2,
+    "LoadSync": true,
+    "IconUrl": "https://raw.githubusercontent.com/xivdev/Penumbra/master/images/icon.png",
+    "NameLoc": "Penumbra-CN",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/Penumbra-CN/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/Penumbra-CN/latest.zip",
+    "LastUpdate": "1798509306"
+  },
+  {
+    "Author": "Ottermandias",
+    "Name": "Glamourer",
+    "NameLoc": "Glamourer-CN",
+    "Changelog": "本分支首次正式发布。支持国服捏脸选项、装备染色、设计和自动化，沿用原有配置与 IPC。请先启用兼容的 Penumbra，再启用本插件。",
+    "Punchline": "调整角色捏脸、装备和染色，将外观保存为设计。",
+    "Description": "Glamourer 简体中文版，由 Endfish 维护。需要启用 Penumbra。与原版共用配置和设计，请先停用其他版本的 Glamourer。",
+    "Tags": [
+      "Appearance",
+      "Glamour",
+      "Race",
+      "Outfit",
+      "Armor",
+      "Clothes",
+      "Skins",
+      "Customization",
+      "Design",
+      "Character"
+    ],
+    "InternalName": "Glamourer",
+    "AssemblyVersion": "1.7.1.3",
+    "RepoUrl": "https://github.com/endfish/Glamourer-CN",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "ImageUrls": null,
+    "IconUrl": "https://raw.githubusercontent.com/Ottermandias/Glamourer/master/images/icon.png",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/Glamourer-CN/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/endfish/DalamudPlugins/main/Glamourer-CN/latest.zip",
+    "LastUpdate": "1798509331"
   }
 ]
